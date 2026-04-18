@@ -1,0 +1,59 @@
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+h1 {
+    color: rgb(0, 166, 222);
+    font-size: 16px;
+}
+
+a:link {
+    color: deepskyblue;
+}
+
+.list_1 {
+    padding-left: 15px;
+    list-style-type: disc;
+}
+
+.list_2 {
+    list-style-type: disc;
+}
+
+.table_1 {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.table_1 td {
+    padding: 12px;
+    border: 1px solid lightgray;
+    text-align: left;
+}
+
+.table_1 td:first-child {
+    width: 20%;
+}
+
+.table_1 td:nth-child(2){
+    width:80%;
+}
+
+.table_2 {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.table_2 th {
+    font-weight: normal;
+}
+
+.table_2 td, th {
+    padding: 12px;
+    border: 1px solid lightgray;
+    text-align: left;
+}
+
+
